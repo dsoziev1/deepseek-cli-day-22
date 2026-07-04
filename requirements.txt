@@ -1,0 +1,12 @@
+# День 22 — RAG-агент (веб)
+numpy>=1.26
+python-dotenv>=1.0
+httpx>=0.27
+fastapi>=0.110
+uvicorn[standard]>=0.29
+
+# эмбеддеры запроса (нужен тот же, что строил индекс в дне 21):
+fastembed>=0.3
+faiss-cpu>=1.8          # опц. — если индекс собран с FAISS
+# sentence-transformers>=2.7   # опц.
+# Ollama-эмбеддеры (ollama-bge-m3/mxbai/nomic) — локальный `ollama serve`, без pip.
